@@ -7,14 +7,6 @@
 I am Haseeb a Backend software engineer 💻, Linux enthusiast 🐧 and village cricketer 🏏.
 If you want to see what I write about visit my [blog](https://haseebmajid.dev/posts).
 
-Currently Building:
-
-- Banter Bus: https://banterbus.games
-- Go Routinely: https://tangled.org/majiy00.tngl.sh/go-routinely
-
-At the moment I am really into developer workflows and looking at ways at improving my own. I have recently really
-gotten into Nix (and NixOS), Neovim and Zellij (and other related tools). I am really into the Linux eco-system
-and currently daily drive a NixOS machine to do everything from development to gaming and general browsing.
 
 ## Blog posts
 <!-- BLOG-POST-LIST:START -->
@@ -24,15 +16,3 @@ and currently daily drive a NixOS machine to do everything from development to g
 - [TIL - How to Escape Single Quotes in Nix Indented Strings](https://haseebmajid.dev/posts/2026-11-13-til-how-to-escape-single-quotes-in-nix-indented-strings/)
 - [Why I Migrated From Authentik to PocketID](https://haseebmajid.dev/posts/2026-08-25-why-i-migrated-from-authentik-to-pocketid/)
 <!-- BLOG-POST-LIST:END -->
-
-## Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=hmajid2301&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=hmajid2301&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
-</div>
-
-<br clear="both">
-
-<img src="https://raw.githubusercontent.com/hmajid2301/hmajid2301/output/snake.svg" alt="Snake animation" />
-
